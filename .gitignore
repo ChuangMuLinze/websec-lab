@@ -1,0 +1,9 @@
+# 运行产物
+progress.db
+actions.log
+__pycache__/
+*.pyc
+
+# 内部交接文档，不随仓库发布
+施工说明.md
+新会话移交.md
